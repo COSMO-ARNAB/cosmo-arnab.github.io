@@ -3,17 +3,28 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101214">
   <title>Wallpaper Turbo — Official Windows App</title>
   <meta name="description" content="Wallpaper Turbo is a free, open-source live wallpaper app for Windows 10 and 11. Explore the desktop demo, installation guide and source code.">
   <link rel="canonical" href="https://cosmo-arnab.github.io/">
   <link rel="icon" href="/favicon.ico">
   <link rel="icon" type="image/png" sizes="192x192" href="/wallpaper-turbo-192.png">
-  <link rel="apple-touch-icon" href="/wallpaper-turbo-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/wallpaper-turbo-180.png">
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="Wallpaper Turbo">
   <meta property="og:title" content="Wallpaper Turbo — Official Windows App">
+  <meta property="og:description" content="Wallpaper Turbo is a free, open-source live wallpaper app for Windows 10 and 11. Explore the desktop demo, installation guide and source code.">
   <meta property="og:url" content="https://cosmo-arnab.github.io/">
   <meta property="og:image" content="https://cosmo-arnab.github.io/Wallpaper-Turbo/wallpaper-turbo-demo.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="Wallpaper Turbo dashboard with a sunset lake wallpaper">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Wallpaper Turbo — Official Windows App">
+  <meta name="twitter:description" content="Wallpaper Turbo is a free, open-source live wallpaper app for Windows 10 and 11. Explore the desktop demo, installation guide and source code.">
+  <meta name="twitter:image" content="https://cosmo-arnab.github.io/Wallpaper-Turbo/wallpaper-turbo-demo.jpg">
+  <meta name="twitter:image:alt" content="Wallpaper Turbo dashboard with a sunset lake wallpaper">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -25,53 +36,78 @@
       "@type": "SoftwareApplication",
       "@id": "https://cosmo-arnab.github.io/Wallpaper-Turbo/#app",
       "name": "Wallpaper Turbo",
+      "description": "Free, open-source live wallpaper app for Windows 10 and 11. Set videos, GIFs, or images as your desktop background.",
       "operatingSystem": "Windows 10, Windows 11 (x64)",
       "applicationCategory": "DesktopEnhancementApplication",
-      "url": "https://cosmo-arnab.github.io/Wallpaper-Turbo/"
+      "url": "https://cosmo-arnab.github.io/Wallpaper-Turbo/",
+      "image": "https://cosmo-arnab.github.io/Wallpaper-Turbo/wallpaper-turbo-demo.jpg",
+      "downloadUrl": "https://github.com/COSMO-ARNAB/Wallpaper-Turbo/releases/latest/download/Wallpaper_Turbo_Setup.exe",
+      "license": "https://github.com/COSMO-ARNAB/Wallpaper-Turbo/blob/main/LICENSE",
+      "sameAs": "https://github.com/COSMO-ARNAB/Wallpaper-Turbo",
+      "offers": {
+        "@type": "Offer",
+        "price": 0,
+        "priceCurrency": "USD"
+      }
     }
   }
   </script>
   <style>
+    :root{color-scheme:dark;--graphite:#101214;--plate:#16181b;--engraved:#2a2e33;--off-white:#f2f0e9;--machine-grey:#b1b5bd;--amber:#ffb454}
     *{box-sizing:border-box}
-    body{margin:auto;width:min(90%,1200px);background:#101214;color:#f2f0e9;font:16px/1.55 "Segoe UI",sans-serif}
-    header,footer,nav{display:flex;align-items:center;gap:1.25rem;flex-wrap:wrap}
+    body{margin:auto;width:min(90%,1200px);background:var(--graphite);color:var(--off-white);font:16px/1.55 "Segoe UI",system-ui,-apple-system,BlinkMacSystemFont,Roboto,sans-serif;overflow-x:clip}
+    header,footer,.actions,footer nav{display:flex;align-items:center;gap:1.1rem 1.25rem;flex-wrap:wrap}
     header,footer{padding:1.35rem 0;justify-content:space-between}
-    header{border-bottom:1px solid #303337}
-    strong{display:flex;gap:.7rem;align-items:center}
+    header{border-bottom:1px solid var(--engraved)}
     a{color:inherit;text-underline-offset:.3em}
-    a:hover{color:#ffb454}
-    a:focus-visible{outline:3px solid #ffb454;outline-offset:5px}
-    main{display:grid;align-items:center;grid-template-columns:4fr 5fr;gap:5%;min-height:70vh;padding:4rem 0}
-    small{font:600 .8rem monospace;letter-spacing:.1em;color:#ffb454;text-transform:uppercase}
-    h1{font-size:clamp(3rem,6.6vw,6rem);line-height:.98;letter-spacing:-.055em;margin:1.3rem 0}
-    p{font-size:1.13rem;max-width:39ch;margin:0 0 2rem;color:#ccd0d5}
-    .cta{padding:.85rem 1.2rem;background:#ffb454;color:#101214;border-radius:.55rem;font-weight:700;text-decoration:none}
-    .cta:hover{background:#ffd299;color:#101214}
-    main img{display:block;width:100%;height:auto;border-radius:1rem}
-    footer{border-top:1px solid #303337;color:#b1b5bd}
-    @media(max-width:850px){main{grid-template-columns:100%;gap:2.2rem;padding:2.6rem 0}h1{font-size:clamp(2.6rem,10vw,5rem)}}
+    a:hover{color:var(--amber)}
+    a:focus-visible{outline:3px solid var(--amber);outline-offset:4px;border-radius:.25rem}
+    .brand{display:inline-flex;gap:.7rem;align-items:center;font-weight:700;text-decoration:none}
+    .brand:hover{color:var(--off-white)}
+    .brand img{display:block;border-radius:.5rem;border:1px solid var(--engraved);background:var(--plate)}
+    main{position:relative;isolation:isolate;display:grid;align-items:center;grid-template-columns:4.2fr 5fr;gap:5%;min-height:min(66vh,560px);padding:clamp(2.2rem,5vh,3.4rem) 0}
+    main::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse closest-side at 72% 45%,#df752c26,transparent),radial-gradient(ellipse closest-side at 68% 68%,#4069d622,transparent)}
+    small{font:600 .8rem ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.1em;color:var(--amber);text-transform:uppercase}
+    h1{font-size:clamp(3rem,6.4vw,5.6rem);line-height:.98;letter-spacing:-.05em;margin:1.1rem 0}
+    p{font-size:1.12rem;max-width:39ch;margin:0 0 1.75rem;color:#ccd0d5}
+    .cta,.btn-secondary{display:inline-flex;align-items:center;justify-content:center;padding:.85rem 1.2rem;border-radius:.55rem;font-weight:700;text-decoration:none}
+    .cta{background:var(--amber);color:var(--graphite)}
+    .cta:hover{background:#ffd299;color:var(--graphite)}
+    .btn-secondary{border:1px solid #46494d;color:var(--off-white);font-weight:600}
+    .btn-secondary:hover{border-color:var(--amber);color:var(--amber)}
+    .facts{display:flex;flex-wrap:wrap;gap:.55rem 1.05rem;list-style:none;margin:1.65rem 0 0;padding:1.15rem 0 0;border-top:1px solid var(--engraved);color:var(--machine-grey);font-size:.875rem}
+    .facts li{display:inline-flex;align-items:center;gap:.45rem}
+    .facts li::before{content:"";width:.35rem;height:.35rem;border-radius:50%;background:var(--amber);flex:none}
+    .preview{display:block;width:100%;height:auto;border-radius:1rem;border:1px solid #414043;background:var(--plate);box-shadow:0 16px 65px #0009,0 0 90px #f582201a}
+    footer{border-top:1px solid var(--engraved);color:var(--machine-grey)}
+    @media(max-width:850px){main{grid-template-columns:100%;gap:2.2rem;padding:2.6rem 0}h1{font-size:clamp(2.6rem,10vw,4.5rem)}}
   </style>
 </head>
 <body>
   <header>
-    <strong><img src="/wallpaper-turbo-192.png" alt="" width="36" height="36">Wallpaper Turbo</strong>
-    <a href="https://github.com/COSMO-ARNAB/Wallpaper-Turbo">GitHub ↗</a>
+    <a class="brand" href="/" aria-current="page"><img src="/wallpaper-turbo-180.png" alt="" width="36" height="36">Wallpaper Turbo</a>
+    <a href="https://github.com/COSMO-ARNAB/Wallpaper-Turbo" rel="noopener noreferrer">GitHub ↗</a>
   </header>
   <main>
     <div>
       <small>Official Windows app</small>
       <h1>Wallpaper Turbo</h1>
       <p>Set a video or GIF as your desktop background. Wallpaper Turbo is free and open source for Windows 10 and 11 (x64).</p>
-      <nav>
+      <div class="actions">
         <a class="cta" href="/Wallpaper-Turbo/#download">Download for Windows</a>
-        <a href="/Wallpaper-Turbo/">See the demo →</a>
-      </nav>
+        <a class="btn-secondary" href="/Wallpaper-Turbo/">See the demo →</a>
+      </div>
+      <ul class="facts" aria-label="Highlights">
+        <li>MP4, MKV, WebM &amp; GIF</li>
+        <li>Auto-pauses in games</li>
+        <li>GPLv3 open source</li>
+      </ul>
     </div>
-    <img src="/Wallpaper-Turbo/wallpaper-turbo-demo.jpg" width="1600" height="900" alt="Wallpaper Turbo dashboard with a sunset lake wallpaper">
+    <img class="preview" src="/Wallpaper-Turbo/wallpaper-turbo-demo.jpg" width="1600" height="900" loading="eager" decoding="async" alt="Wallpaper Turbo dashboard with a sunset lake wallpaper">
   </main>
   <footer>
     <a href="/Wallpaper-Turbo/#guide">Installation guide</a>
-    <nav><a href="/Wallpaper-Turbo/privacy">Privacy</a><a href="/Wallpaper-Turbo/terms">Terms</a></nav>
+    <nav aria-label="Footer"><a href="/Wallpaper-Turbo/privacy">Privacy</a><a href="/Wallpaper-Turbo/terms">Terms</a></nav>
   </footer>
 </body>
 </html>

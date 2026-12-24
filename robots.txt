@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
+Sitemap: https://cosmo-arnab.github.io/sitemap.xml
 Sitemap: https://cosmo-arnab.github.io/Wallpaper-Turbo/sitemap.xml
